@@ -11,6 +11,7 @@
   - 대문자 약어는 대문자로 작성한다. `HTML`, `URL`
   - styled-component : 대문자로 시작하는 카멜케이스, 가장 앞에 태그 붙여주기 ex) `DivSection`
   - Scss : className은 소문자로 시작하는 카멜케이스 `divSection`  
+
 (4) 기능 컴포넌트와 스타일(css) 파일 분리하여 폴더에 담는다.  
 (5) 변수 : 값이 변하지 않는 변수는 `const`, 변하는 변수는 `let`을 사용하여 선언한다.  
 (6) 공용으로 사용하는 컴포넌트는 elements 폴더 사용한다.  
